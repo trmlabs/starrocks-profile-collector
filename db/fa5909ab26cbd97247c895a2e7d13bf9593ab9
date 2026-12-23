@@ -1,0 +1,21 @@
+go.mod
+  s_1db53ee36d7ea9::t_d680a673c627fc 70-71,73-75
+go.sum
+  s_1db53ee36d7ea9::t_14f3e29825f212 161-164,167-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.23",
+  "base_commit_sha": "dbfa5909ab26cbd97247c895a2e7d13bf9593ab9",
+  "prompts": {},
+  "sessions": {
+    "s_1db53ee36d7ea9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "95708f3e-f8b5-4f3b-9c5b-09f97c1bd5c6",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
